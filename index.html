@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oferta Especial | Apenas R$39,90</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* ===== HEADER ===== */
+header{
+  min-height:100vh;
+  background:linear-gradient(135deg,#2563eb,#9333ea);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px;
+}
+
+.hero{
+  max-width:900px;
+}
+
+.hero h1{
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+.hero span{
+  color:#fde047;
+}
+
+.hero p{
+  font-size:1.2rem;
+  opacity:0.9;
+}
+
+/* BOTÃO NEON */
+.btn{
+  margin-top:35px;
+  display:inline-block;
+  padding:18px 40px;
+  font-size:1.2rem;
+  font-weight:600;
+  border-radius:50px;
+  color:#0f172a;
+  background:#fde047;
+  text-decoration:none;
+  box-shadow:0 0 25px #fde047;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 45px #fde047;
+}
+
+/* ===== SECTIONS ===== */
+section{
+  padding:90px 20px;
+  text-align:center;
+}
+
+section h2{
+  font-size:2.4rem;
+  margin-bottom:15px;
+}
+
+section p{
+  max-width:700px;
+  margin:auto;
+  opacity:0.85;
+}
+
+/* ===== CARDS ===== */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+  margin-top:50px;
+}
+
+.card{
+  background:linear-gradient(160deg,#1e293b,#020617);
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 20px 50px rgba(0,0,0,0.4);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-15px) scale(1.02);
+  box-shadow:0 30px 70px rgba(0,0,0,0.6);
+}
+
+.card h3{
+  margin-bottom:15px;
+  color:#fde047;
+}
+
+/* ===== DEPOIMENTOS ===== */
+.testimonial{
+  font-style:italic;
+}
+
+/* ===== FAQ ===== */
+.faq{
+  text-align:left;
+}
+
+.faq h4{
+  color:#fde047;
+}
+
+/* ===== CTA FINAL ===== */
+.cta{
+  background:linear-gradient(135deg,#9333ea,#2563eb);
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#020617;
+  padding:30px;
+  text-align:center;
+  font-size:0.9rem;
+  opacity:0.8;
+}
+
+/* ===== ANIMAÇÕES ===== */
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+  .hero h1{
+    font-size:2.2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero fade">
+    <h1>Tenha acesso completo por apenas <span>R$39,90</span></h1>
+    <p>Uma solução moderna, prática e poderosa para mudar seus resultados ainda hoje.</p>
+    <a class="btn" href="https://pay.kiwify.com.br/TorNMXE">COMPRAR AGORA</a>
+  </div>
+</header>
+
+<section class="fade">
+  <h2>O que você vai receber</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Conteúdo Premium</h3>
+      <p>Material organizado, direto ao ponto e fácil de aplicar.</p>
+    </div>
+    <div class="card">
+      <h3>Acesso Imediato</h3>
+      <p>Comprou, recebeu. Simples assim.</p>
+    </div>
+    <div class="card">
+      <h3>Atualizações</h3>
+      <p>Conteúdo sempre atualizado sem custo extra.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fade">
+  <h2>Resultados Reais</h2>
+  <div class="cards">
+    <div class="card testimonial">
+      <p>"Nunca vi algo tão simples e eficiente."</p>
+      <strong>- Ana Paula</strong>
+    </div>
+    <div class="card testimonial">
+      <p>"Vale muito mais do que custa."</p>
+      <strong>- Rodrigo M.</strong>
+    </div>
+    <div class="card testimonial">
+      <p>"Mudou completamente minha forma de trabalhar."</p>
+      <strong>- Lucas S.</strong>
+    </div>
+  </div>
+</section>
+
+<section class="fade">
+  <h2>Perguntas Frequentes</h2>
+  <div class="cards faq">
+    <div class="card">
+      <h4>Como recebo?</h4>
+      <p>Após o pagamento, o acesso é imediato.</p>
+    </div>
+    <div class="card">
+      <h4>Funciona no celular?</h4>
+      <p>Sim, totalmente otimizado para mobile.</p>
+    </div>
+    <div class="card">
+      <h4>Tem garantia?</h4>
+      <p>Sim, garantia total conforme a plataforma.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta fade">
+  <h2>Comece agora mesmo</h2>
+  <p>Aproveite por apenas <strong>R$39,90</strong></p>
+  <a class="btn" href="https://pay.kiwify.com.br/TorNMXE">QUERO ACESSAR AGORA</a>
+</section>
+
+<footer>
+  <p>© 2026 Todos os direitos reservados</p>
+</footer>
+
+<script>
+const elements = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll',()=>{
+  elements.forEach(el=>{
+    const top = el.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
